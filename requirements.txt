@@ -1,0 +1,6 @@
+unsloth
+trl
+datasets
+pandas
+scikit-learn
+gradio   # اختياري: لواجهة الويب (--ui)
